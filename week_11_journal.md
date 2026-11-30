@@ -31,12 +31,17 @@ I also added an animation for the elipsis as it was in the Figma prototype.
 
 ---
 
-![](<>)
-![](<>)
+![](<Images/Preparing Loading Screen Week 11.png>)
+![](<Images/Done Loading Screen Week 11.png>)
 
 ---
 
 ## Now the goal for this week is:
+My goal for this week is to find out how to get the writing to align itself on the website and how to make it so that when the website's window changes, all text and animation change with it properly. And I also want to simplify the work of my other teammates by changing the JavaScript code so that it is easier for my team to just call my files whenever they wanting a loading screen or whenever they want to load in a lot of images and videos.
 
+As for my goal as a team, I want to see what VK and Oswaldo have to say for our next meeting and see if I can have any part in helping them and setting things up for them. Otherwise, I will just continue with my part of the project so that it is perfectly ready for my team.
 
 ## Our Fizzy Kanban
+Everything in our Fizzy Kanban is the same except for the "Maybe?" section now has a card called "Overlapping images" so that in teh editor we will try to make it possible for VK to overlap images when they want.
+
+The only other different is that I have been commenting on my "In-progress" task "Preparing/Loading Screen" all the changes I have made and what I ahve left to do. 
