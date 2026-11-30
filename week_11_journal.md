@@ -13,7 +13,7 @@ We are coming to a close on our meetings with Sabine as this is our second to la
 * We should explain to VK what we will give them in terms of our website, and how we will give it to them, so that even if they do not understand code, they can use this website and continue the project on their own.
 * There may be a way to link the images directly from the drive onto the website.
 * We should talk to Oswaldo about hosting now.
-* FOr the report at the end of the semester, we should focus on documenting our process.
+* For the report at the end of the semester, we should focus on documenting our process.
 
 ### Meeting with VK
 We did not have a meeting with VK because we were all in the process of working on our own parts of the website and it would be confusing for VK. But, we did try to find Oswaldo on the 10th floor of the EV. When we found him, we brought up VK's idea of LeParc building an entire server but that it would take months, so we need a quick alternative for now. We gave the example of Namecheap and Oswaldo said he would look into Concordia's hosting.
