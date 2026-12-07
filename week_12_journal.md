@@ -6,10 +6,10 @@ title: CART 470 Project Journal
 
 ## Journal Entry Week 12
 
-### Meeting with Sabine Wednesday, November 25th
+### Meeting with Sabine Wednesday, December 2nd
 
 
-### Meeting with VK
+### Meeting with VK Wednesday, December 2nd
 
 
 ## This week's productivity
